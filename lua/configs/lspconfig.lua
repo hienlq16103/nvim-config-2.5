@@ -31,10 +31,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 local servers = {
   lua_ls = {},
-  sqlls = {},
   markdown_oxide = {},
-  clangd = {},
-  taplo = {},
   html = {},
   ts_ls = {},
   cssls = {},
