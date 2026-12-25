@@ -14,9 +14,26 @@ M.base46 = {
     NeogitDiffDeleteHighlight = { bg = "#5c3636", fg = "#9e5962" },
     NeogitDiffAddCursor = { bg = "#445b51", fg = "#97b084" },
     NeogitDiffDeleteCursor = { bg = "#673d3d", fg = "#9e5962" },
+
     NvimDapViewTab = { fg = "#abb2bf", bg = "#282c34" },
     NvimDapViewTabSelected = { fg = "#98c379", bg = "#3e4452", bold = true },
-    NvimDapViewTabFill = { bg = "#1e222a" }
+    NvimDapViewTabFill = { bg = "#1e222a" },
+
+    RainbowRed = { fg = "#E06C75" },
+    RainbowYellow = { fg = "#E5C07B" },
+    RainbowBlue = { fg = "#61AFEF" },
+    RainbowOrange = { fg = "#D19A66" },
+    RainbowGreen = { fg = "#98C379" },
+    RainbowViolet = { fg = "#C678DD" },
+    RainbowCyan = { fg = "#56B6C2" },
+
+    RainbowRedUnderline = { sp = "#E06C75", underline = true },
+    RainbowYellowUnderline = { sp = "#E5C07B", underline = true },
+    RainbowBlueUnderline = { sp = "#61AFEF", underline = true },
+    RainbowOrangeUnderline = { sp = "#D19A66", underline = true },
+    RainbowGreenUnderline = { sp = "#98C379", underline = true },
+    RainbowVioletUnderline = { sp = "#C678DD", underline = true },
+    RainbowCyanUnderline = { sp = "#56B6C2", underline = true },
   },
   hl_override = {
   }

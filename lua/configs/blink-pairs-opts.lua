@@ -1,4 +1,4 @@
-local rainbow_highlights = require("configs.rainbow-highlights")
+local rainbow_highlights = require("configs.rainbow-highlight-groups").indent
 
 return {
   highlights = {
