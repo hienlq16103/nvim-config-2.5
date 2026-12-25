@@ -15,21 +15,6 @@ return {
     opts = require "configs.nvim-treesitter-opts"
   },
   {
-    "lukas-reineke/indent-blankline.nvim",
-    main = "ibl",
-    ---@module "ibl"
-    ---@type ibl.config
-    opts = {},
-    config = function()
-      require "configs.indent-blankline"
-    end,
-  },
-  {
-    "HiPhish/rainbow-delimiters.nvim",
-    event = "User FilePost",
-    submodules = false,
-  },
-  {
     "folke/which-key.nvim",
     enabled = false,
   },
@@ -38,8 +23,22 @@ return {
     enabled = false,
   },
   {
-    "cohama/lexima.vim",
+    'saghen/blink.pairs',
+    dependencies = 'saghen/blink.lib',
+    version = '*',
+    build = function()
+      require('blink.pairs').download():pwait(60000)
+    end,
     event = "User FilePost",
+    opts = require("configs.blink-pairs-opts"),
+  },
+  {
+    'saghen/blink.indent',
+    --- @module 'blink.indent'
+    --- @type blink.indent.Config
+
+    event = "User FilePost",
+    opts = require("configs.blink-indent-opts"),
   },
   {
     "kkoomen/vim-doge",
@@ -139,7 +138,6 @@ return {
       },
     },
   },
-  { import = "nvchad.blink.lazyspec" },
   {
     "saghen/blink.cmp",
     opts = {
