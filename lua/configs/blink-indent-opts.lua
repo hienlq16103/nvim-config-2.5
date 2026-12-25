@@ -1,5 +1,5 @@
-local rainbow_highlights = require("configs.rainbow-highlights")
-local rainbow_highlights_underline = require("configs.rainbow-highlights-underline")
+local rainbow_highlights_indent = require("configs.rainbow-highlight-groups").indent
+local rainbow_highlights_underline = require("configs.rainbow-highlight-groups").underline
 
 return {
   static = {
@@ -7,7 +7,7 @@ return {
   },
   scope = {
     enabled = true,
-    highlights = rainbow_highlights,
+    highlights = rainbow_highlights_indent,
     underline = {
       enabled = true,
       highlights = rainbow_highlights_underline,
