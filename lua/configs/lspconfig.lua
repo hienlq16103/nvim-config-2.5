@@ -33,7 +33,6 @@ local servers = {
   lua_ls = {},
   markdown_oxide = {},
   clangd = {},
-  fish_lsp = {},
 }
 
 for name, opts in pairs(servers) do
