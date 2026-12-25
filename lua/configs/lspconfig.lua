@@ -33,24 +33,10 @@ local servers = {
   lua_ls = {},
   markdown_oxide = {},
   clangd = {},
+  roslyn_ls = {},
 }
 
 for name, opts in pairs(servers) do
   vim.lsp.config(name, opts)
   vim.lsp.enable(name)
 end
-
-vim.lsp.config("roslyn", {
-  settings = {
-    ["csharp|background_analysis"] = {
-      dotnet_analyzer_diagnostics_scope = "defaults",
-      dotnet_compiler_diagnostics_scope = "openFiles",
-    },
-    ["csharp|code_lens"] = {
-      dotnet_enable_references_code_lens = true,
-    },
-    ["csharp|symbol_search"] = {
-      dotnet_search_reference_assemblies = true,
-    },
-  },
-})

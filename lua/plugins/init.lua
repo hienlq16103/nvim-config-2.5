@@ -121,24 +121,6 @@ return {
     },
   },
   {
-    "seblyng/roslyn.nvim",
-    ft = "cs",
-    ---@module 'roslyn.config'
-    ---@type RoslynNvimConfig
-    opts = {
-      filewatching = "roslyn",
-    },
-  },
-  {
-    "mason-org/mason.nvim",
-    opts = {
-      registries = {
-        "github:mason-org/mason-registry",
-        "github:Crashdummyy/mason-registry",
-      },
-    },
-  },
-  {
     "saghen/blink.cmp",
     opts = {
       cmdline = { enabled = false },
